@@ -11,6 +11,7 @@ import java.util.Scanner;
  * @author hermi
  */
 public class JavaLook {
+    
     private static EmailAccount[] cuentas= new EmailAccount[100];
     private static EmailAccount cuentaActiva= null;
     private static Scanner teclado= new Scanner(System.in);
