@@ -14,7 +14,7 @@ public class EmailAccount {
     private String nombreCompleto;
     private Email[] inbox;
 
-    public EmailAccount(String email, String password, String nombreCompleto, Email[] inbox) {
+    public EmailAccount(String email, String password, String nombreCompleto) {
         this.email = email;
         this.password = password;
         this.nombreCompleto = nombreCompleto;
